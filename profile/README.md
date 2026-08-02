@@ -1,13 +1,13 @@
 # StoreInspect
 
-[StoreInspect](https://storeinspect.com) is a Shopify store intelligence platform for lead generation and competitive research.
+[StoreInspect](https://storeinspect.com) is a searchable database of Shopify stores, technologies, and contacts.
 
-Agencies, Shopify app developers, and B2B SaaS teams use StoreInspect to search Shopify stores by market, traffic, revenue, themes, apps, pixels, and ads; find technology gaps; and reach relevant decision-makers.
+Search by market, traffic, revenue, theme, apps, pixels, or ads. Use app and pixel filters to find stores missing a technology, then view decision-maker contacts.
 
 ## Public integrations
 
-- [StoreInspect MCP](https://github.com/StoreInspect/storeinspect-mcp) — connect ChatGPT, Claude, Codex, Cursor, VS Code, and other AI clients to StoreInspect through hosted OAuth
-- [StoreInspect for n8n](https://github.com/StoreInspect/n8n-nodes-storeinspect) — search and enrich Shopify stores and contacts from n8n workflows
+- [StoreInspect MCP](https://github.com/StoreInspect/storeinspect-mcp) - Connect ChatGPT, Claude, Codex, Cursor, VS Code, and other AI clients through OAuth
+- [StoreInspect for n8n](https://github.com/StoreInspect/n8n-nodes-storeinspect) - Search and enrich Shopify stores and contacts from n8n workflows
 
 ## Resources
 
@@ -16,4 +16,4 @@ Agencies, Shopify app developers, and B2B SaaS teams use StoreInspect to search 
 - [MCP quickstart](https://storeinspect.com/docs/mcp/quickstart)
 - [Shopify Store Leads API](https://storeinspect.com/api)
 
-For product support or security reports, email [support@storeinspect.com](mailto:support@storeinspect.com). Use the repository issue trackers for non-sensitive integration bugs and documentation requests.
+Email [support@storeinspect.com](mailto:support@storeinspect.com) for product support or security reports. Use GitHub issues for non-sensitive integration bugs and documentation problems.
