@@ -1,6 +1,6 @@
 # StoreInspect
 
-[StoreInspect](https://storeinspect.com) is a database of 3M+ Shopify stores and 3.9M+ contacts for agencies, Shopify app teams and B2B sales teams.
+[StoreInspect](https://storeinspect.com) is a database of 3M+ Shopify stores and 4M+ contacts for agencies, Shopify app teams and B2B sales teams.
 
 Search by market, traffic, revenue, theme, apps, pixels, or ads. Use app and pixel filters to find stores missing a technology, then view decision-maker contacts. There is a free plan; Pro is $99/month.
 
